@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- This is the head　section, containing out title and meta information -->
+    <header>
+     <h1 >BUVIC FASHIONS</h1> 
+      <nav>
+         <ul>
+           <li><a href="#about">About</a></li>
+           <li><a href="#services">services</a></li>
+           <li><a href="#gallery">Gallery</a></li>
+           <li><a href="#contact">Contact</a></li>
+        
+         </ul>
+      </nav>
+    </header>
+
+    <hr />
+
+    <!-- The main content area -->  
+    <main>
+
+        
+        <button id="myButton">Click me </button>
+        <div id="data" style="color: green"></div>
+
+
+   
+        <section id="about">
+        <h2>About Us</h2>
+        <div class="about-container">
+            <img class="my-picture-image" src="buvic.png" alt="HTML buvic.png">
+            <div class="about-text">
+                <p>Welcome to BUVIC FASHIONS!</p>
+                <p>I'm Amusa Abisola Bukola, the designer and founder of BUVIC FASHIONS,based in Lagos, Nigeria.I believe getting the right fit and style can make all the difference in how you feel and present yourself. So every piece we create is designed to make you feel confident,made with intention, care, and a keen eye for detail.Since 2022, i've been creating bespoke outfits for brides,women, and kids from Aso oke bridals to wedding dresses to birthday and reception looks. 
+                    whether you are looking for a custom-made outfit for a special occasion or simply want to elevate your everyday style, we are here to help you look and feel your best. Thank you for choosing BUVIC FASHIONS, where fashion meets individuality.
+                </p>
+            </div>
+        </div>
+    </section>
+    <hr />
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <p>Here are the services we offer:</p>
+        <ul>
+            <li>Fashion Consultation</li>
+            <li>Custom Tailoring</li>
+            <li>Bridals</li>
+            <li>Styling Sessions</li>
+        </ul>
+    </section>
+
+    <hr />
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-container">
+            <img src="img/bride 1.png" alt="HTML img bride 1.png">
+            <img src="img/bride 2.png" alt="HTML img bride 2.png">
+            <img src="img/bride 4.png" alt="HTML img bride 4.png">
+            <img src="img/eva .png" alt="HTML img/eva.png">
+            <img src="buvic.png" alt="HTML buvic.png">
+            <img src="img/bride aso oke.png" alt="HTML img aso oke.png">
+        </div>
+
+        <hr />
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form  id =myform action="submit_form.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"><br>
+                <p id="name-error" class="error"></p>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"> <br>
+                <p id="email-error" class="error"></p>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" cols="30" rows="10"></textarea>
+                <p id="message-error" class="error"></p>
+
+                <br />
+                <button type="submit">Submit</button>
+                
+            </form>
+        </section>
+    </section>
+    </main>
+
+    <hr />
+
+    <footer>
+        <p>&copy; contact me at <a href="mailto:buvicfashions@gmail.com">buvicfashions@gmail.com</a></p>
+    </footer>
+    <script src="script.js"></script>
+<body>    
+</html> 
